@@ -10,7 +10,7 @@ Each note follows a realistic back-and-forth interview format—highlighting how
 
 | # | Topic | Domain | Core Patterns Covered |
 | :--- | :--- | :--- | :--- |
-| **01** | [To-Do List App for 1 Billion Users](./System Design: To-Do List App for 1 Billion Users.md) | Consumer Backend | User-ID sharding, decoupled time-based reminder tables, modulo salting |
+| **01** | [To-Do List App for 1 Billion Users](<./System Design: To-Do List App for 1 Billion Users.md>) | Consumer Backend | User-ID sharding, decoupled time-based reminder tables, modulo salting |
 | **02** | [Scheduled Marketing & Push Notifications](./02-scheduled-marketing-notifications.md) | E-Commerce / Messaging | Ephemeral execution queues, avoiding scatter-gather, flash-sale load balancing |
 | **03** | [Distributed Task / Cron Job Scheduler](./03-distributed-task-scheduler.md) | Distributed Infrastructure | Dispatcher vs. Executor separation, visibility leases, idempotency keys |
 | **04** | [Historical Tick Data & Order Book Replay](./04-quant-historical-tick-data-replay.md) | Quantitative Finance | Composite `(symbol, date)` sharding, chronological time-bucketing for hot symbols |
